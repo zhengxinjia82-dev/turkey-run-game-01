@@ -1,0 +1,135 @@
+/* GOBBLE & HIDE — autumn farmhouse HUD: dark walnut panels, cream text,
+   amber accents. The canvas is the 1280x720 game; the panels overlay it. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #171008;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#wrap {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#game {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+#topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: rgba(24, 18, 12, 0.88);
+  border-bottom: 3px solid #d8a04a;
+  color: #fdf6e3;
+  box-sizing: border-box;
+}
+#topbar .stage {
+  font-weight: 800;
+  font-size: 20px;
+  color: #ffcf3d;
+  margin-right: 14px;
+  letter-spacing: 1px;
+}
+#topbar .objective {
+  font-size: 15px;
+  color: #c9b896;
+}
+#topbar .stat {
+  font-size: 14px;
+  color: #c9b896;
+  margin-left: 18px;
+  letter-spacing: 1px;
+}
+#topbar .stat b {
+  color: #fdf6e3;
+  font-size: 18px;
+}
+.panel {
+  position: absolute;
+  top: 74px;
+  width: 196px;
+  padding: 12px 14px;
+  background: rgba(24, 18, 12, 0.82);
+  border: 2px solid rgba(216, 160, 74, 0.55);
+  border-radius: 10px;
+  color: #fdf6e3;
+  box-sizing: border-box;
+}
+#left-panel { left: 14px; }
+#right-panel { right: 14px; }
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #ffcf3d;
+}
+.panel .row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 3px 0;
+  color: #c9b896;
+}
+.panel .row b { color: #fdf6e3; }
+.panel p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #fdf6e3;
+  margin: 4px 0 10px;
+}
+.panel .muted { color: #c9b896; font-size: 12px; }
+.meter {
+  height: 10px;
+  background: rgba(253, 246, 227, 0.18);
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 2px 0 8px;
+}
+#hud-alert-fill {
+  height: 100%;
+  width: 0%;
+  background: #ffcf3d;
+  transition: width 0.15s linear;
+}
+#bottombar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: rgba(24, 18, 12, 0.88);
+  border-top: 2px solid rgba(216, 160, 74, 0.55);
+  color: #c9b896;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+#bottombar span:first-child {
+  color: #ffcf3d;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

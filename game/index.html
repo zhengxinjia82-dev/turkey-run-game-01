@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOBBLE &amp; HIDE — Tom's Great Turkey Escape</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Gobble and Hide: a turkey escape game. Hide in hay bales, dash past the farmer, dodge the oven and the carving knife, and reach the green exit."></canvas>
+  <header id="topbar">
+    <div class="tb-left">
+      <span id="hud-stage" class="stage">1 · FARMYARD</span>
+      <span id="hud-objective" class="objective">Reach the green EXIT — stay out of Bram’s sight cone</span>
+    </div>
+    <div class="tb-right">
+      <span class="stat">SCORE <b id="hud-score">0</b></span>
+      <span class="stat">BEST <b id="hud-best">0</b></span>
+      <span class="stat">LIVES <b id="hud-lives">♥♥♥</b></span>
+      <span class="stat">CORN <b id="hud-corn">0 / 8</b></span>
+    </div>
+  </header>
+  <aside id="left-panel" class="panel">
+    <h2>FIELD NOTES</h2>
+    <div class="row"><span>ALERT</span><b id="hud-alert-num">0%</b></div>
+    <div class="meter"><div id="hud-alert-fill"></div></div>
+    <div class="row"><span>FARMER</span><b id="hud-threat">PATROL</b></div>
+    <div class="row"><span>HIDDEN</span><b id="hud-hidden">—</b></div>
+    <div class="row"><span>HIDEOUTS USED</span><b id="hud-hides">0</b></div>
+    <div class="row"><span>TIMES SPOTTED</span><b id="hud-spotted">0</b></div>
+    <div class="row"><span>DASH</span><b id="hud-dash">READY</b></div>
+  </aside>
+  <aside id="right-panel" class="panel">
+    <h2>NEXT DANGER</h2>
+    <p id="hud-next">FARMER PATROL — long sight cone</p>
+    <h2>HOW TO RUN</h2>
+    <p>Move — WASD / arrows or click<br>Dash — SHIFT / SPACE<br>Hide — walk into a hay bale<br>Sound — M to mute</p>
+    <p class="muted">Screen: <span id="hud-screen">TITLE</span></p>
+  </aside>
+  <footer id="bottombar">
+    <span>GOBBLE &amp; HIDE — Tom's Great Turkey Escape</span>
+    <span>Farmyard → Barn → Kitchen · Grab corn · Mind the cone · Reach the green EXIT</span>
+  </footer>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
